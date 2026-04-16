@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"pages\\\\index.js -> ../components/CalendarView\":{\"id\":\"pages\\\\index.js -> ../components/CalendarView\",\"files\":[\"static/chunks/components_CalendarView_js.js\"]}}"
